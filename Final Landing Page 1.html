@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>You Have Almost Been Phished!</title>
+  <style>
+    body {
+      font-family: cambria;
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 20px;
+    }
+    h1 {
+      color: #333;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .tip-container {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .tip {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 45%;
+      margin: 0 10px;
+    }
+    .combined-table {
+      display: flex;
+      justify-content: space-between;
+    }
+    .caution {
+      text-align: center;
+      font-size: 36px;
+      color: #ff6b6b;
+      margin-bottom: 10px;
+    }
+    .do {
+      background-color: #d4edda;
+      border-color: #c3e6cb;
+    }
+    .dont {
+      background-color: #f8d7da;
+      border-color: #f5c6cb;
+    }
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin: 0;
+    }
+	.caution {
+  font-size: 80px; /* Adjust the value to increase or decrease the size */
+  color: red;
+}
+  </style>
+</head>
+<body>
+
+<div style="display:flex;justify-content:center;align-items:center;width:100%;">
+  <img src="data:image/jpeg;base64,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"
+       alt="Apcotex logo"
+       style="display:block;width:auto;height:auto;max-height:150px;vertical-align:middle;"/>
+  </div>
+  <h1>You Have Almost Been Phished!</h1>
+  
+  <h4 align=center>This incident involves a phishing activity, and unfortunately, you have been targeted through social engineering tactics.</h4>
+<h4 align=center>Following are the points that one should be careful while dealing with emails.</h4>
+  
+  <div class="tip-container">
+    <div class="tip do">
+      <h2>Do:</h2>
+      <ul>
+        <li>Check if the email address and the sender name match.</li>
+        <li>Verify Domain Name.</li>
+        <li>Hover your mouse over links before you click on them to see if the URL looks legitimate.</li>
+        <li>Always check for files with a “double extension”.</li>
+        <li>Report suspicious emails or forward those emails to IT Department.</li>
+        <li>Understand that reputable businesses will never ask for personal information via email.</li>
+        <li>Resist pressure to make a decision immediately.</li>
+      </ul>
+    </div>
+
+    <div class="tip dont">
+      <h2>Don't:</h2>
+      <ul>
+        <li>Do not respond or reply if email address and the sender name do not match.</li>
+        <li>Do not copy and paste the link into the URL section of your browser to check it.</li>
+        <li>Don't share sensitive info via email.</li>
+        <li>Don't reply to spam.</li>
+        <li>Avoid unverified link clicks.</li>
+        <li>Don't use public Wi-Fi for sensitive tasks.</li>
+        <li>Be wary of urgent requests.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
